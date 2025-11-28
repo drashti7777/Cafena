@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFENA</title>
+    <!-- Custom css -->
+    <link rel="stylesheet" href="style2.css">
+    <!-- Font Awesome Cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Awaken Your Senses with Our Coffee Registration</h2>
+    <form action="index.html" onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Name" required>
+      <div class="error-message">Enter your name.</div>
+      
+      <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+      <div class="error-message">Phone number must contain exactly 10 digits.</div>
+      
+      <input type="password" id="password" placeholder="Password" required>
+      <div class="error-message">Password is required.</div>
+      
+      <input type="password" id="confirm-password" placeholder="Confirm Password" required>
+      <div class="error-message">Confirm your password.</div>
+
+      <input type="text" id="pincode" placeholder="Pincode" pattern="[0-9]{6}" required>
+      <div class="error-message">Pincode must contain exactly 6 digits.</div>
+
+      <input type="submit" value="Register">
+    </form>
+  </div>
+
+  <script src="valid.js"></script>
+</body>
+</html>
